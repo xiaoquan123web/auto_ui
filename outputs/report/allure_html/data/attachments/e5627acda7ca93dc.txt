@@ -1,0 +1,28 @@
+[32m2026-03-31 14:38:28.348[0m | [34m[1mDEBUG   [0m | [36mconftest[0m:[36minit_drivers[0m:[36m29[0m - [34m[1m此时的driver类型:chrome[0m
+[32m2026-03-31 14:38:29.101[0m | [34m[1mDEBUG   [0m | [36mcase_keys.locator_key[0m:[36m__init__[0m:[36m24[0m - [34m[1m当前wk运行driver是<selenium.webdriver.chrome.webdriver.WebDriver (session="ff732870763ef28e8ab76be880ec5d3a")>[0m
+[32m2026-03-31 14:38:29.101[0m | [1mINFO    [0m | [36mcase_keys.allure_key[0m:[36mallure_step_log[0m:[36m20[0m - [1m打开登录页面[0m
+[32m2026-03-31 14:38:29.101[0m | [1mINFO    [0m | [36mcase_keys.allure_key[0m:[36mallure_step_log[0m:[36m20[0m - [1m打开https://login.dingtalk.com/oauth2/challenge.htm?redirect_uri=https%3A%2F%2Fapp58778.eapps.dingtalkcloud.com%2Fv2%2Findex.html%23%2Flogin%3FcorpId%3Dding8b3d719c932b311dacaaa37764f94726&response_type=code&client_id=suiteiohfa4dejqxq65ig&scope=openid&prompt=consent地址[0m
+[32m2026-03-31 14:38:49.535[0m | [1mINFO    [0m | [36mcase_keys.allure_key[0m:[36mallure_step_log[0m:[36m20[0m - [1m断言当前是否已经登录了[0m
+[32m2026-03-31 14:38:49.536[0m | [1mINFO    [0m | [36mcase_keys.allure_key[0m:[36mallure_step_log[0m:[36m20[0m - [1m点击登录[0m
+[32m2026-03-31 14:38:49.536[0m | [34m[1mDEBUG   [0m | [36mcase_keys.allure_key[0m:[36mallure_step_log[0m:[36m22[0m - [34m[1m正在使用 xpath 方法定位 //*[@id="root"]/div/div[2]/div[1]/div/div[7]/div/div/div[4] 元素[0m
+[32m2026-03-31 14:38:57.931[0m | [1mINFO    [0m | [36mcase_keys.allure_key[0m:[36mallure_step_log[0m:[36m20[0m - [1m点击自动登录[0m
+[32m2026-03-31 14:38:57.932[0m | [34m[1mDEBUG   [0m | [36mcase_keys.allure_key[0m:[36mallure_step_log[0m:[36m22[0m - [34m[1m正在使用 xpath 方法定位 /html/body/div/div/div[2]/div[1]/div/div[17]/div[2]/div/div[4]/div[3]/div/div 元素[0m
+[32m2026-03-31 14:38:57.991[0m | [1mINFO    [0m | [36mcase_keys.allure_key[0m:[36mallure_step_log[0m:[36m20[0m - [1m强制点击元素 ['xpath', '/html/body/div/div/div[2]/div[1]/div/div[17]/div[2]/div/div[4]/div[3]/div/div'][0m
+[32m2026-03-31 14:38:57.991[0m | [1mINFO    [0m | [36mcase_keys.allure_key[0m:[36mallure_step_log[0m:[36m20[0m - [1m点击账号登录[0m
+[32m2026-03-31 14:38:57.992[0m | [34m[1mDEBUG   [0m | [36mcase_keys.allure_key[0m:[36mallure_step_log[0m:[36m22[0m - [34m[1m正在使用 xpath 方法定位 /html/body/div/div/div[2]/div[1]/div/div[17]/div[2]/div/div[4]/div[1]/div/div[1]/div 元素[0m
+[32m2026-03-31 14:38:58.056[0m | [1mINFO    [0m | [36mcase_keys.allure_key[0m:[36mallure_step_log[0m:[36m20[0m - [1m强制点击元素 ['xpath', '/html/body/div/div/div[2]/div[1]/div/div[17]/div[2]/div/div[4]/div[1]/div/div[1]/div'][0m
+[32m2026-03-31 14:38:58.057[0m | [1mINFO    [0m | [36mcase_keys.allure_key[0m:[36mallure_step_log[0m:[36m20[0m - [1m点击登录[0m
+[32m2026-03-31 14:38:58.057[0m | [34m[1mDEBUG   [0m | [36mcase_keys.allure_key[0m:[36mallure_step_log[0m:[36m22[0m - [34m[1m正在使用 xpath 方法定位 //*[@id="root"]/div/div[2]/div[1]/div/div[7]/div/div/div[4] 元素[0m
+[32m2026-03-31 14:39:03.233[0m | [1mINFO    [0m | [36mcase_keys.allure_key[0m:[36mallure_step_log[0m:[36m20[0m - [1m强制点击元素 ['xpath', '//*[@id="root"]/div/div[2]/div[1]/div/div[7]/div/div/div[4]'][0m
+[32m2026-03-31 14:39:03.234[0m | [34m[1mDEBUG   [0m | [36mcase_keys.allure_key[0m:[36mallure_step_log[0m:[36m22[0m - [34m[1m正在使用 xpath 方法定位 //*[@id="root"]/div/div[2]/div[1]/div/div[7]/div/div/div[4] 元素[0m
+[32m2026-03-31 14:39:03.277[0m | [1mINFO    [0m | [36mcase_keys.allure_key[0m:[36mallure_step_log[0m:[36m20[0m - [1m强制点击元素 ['xpath', '//*[@id="root"]/div/div[2]/div[1]/div/div[7]/div/div/div[4]'][0m
+[32m2026-03-31 14:39:03.278[0m | [1mINFO    [0m | [36mcase_keys.allure_key[0m:[36mallure_step_log[0m:[36m20[0m - [1m断言登录后首页是否有预期页面[0m
+[32m2026-03-31 14:39:03.279[0m | [34m[1mDEBUG   [0m | [36mcase_keys.allure_key[0m:[36mallure_step_log[0m:[36m22[0m - [34m[1m正在使用 xpath 方法定位 //*[@id="app"]/div[1]/div/div[2]/div/div/div[1]/div[1]/div[1]/div[1] 元素[0m
+[32m2026-03-31 14:39:05.952[0m | [1mINFO    [0m | [36mcase_keys.allure_key[0m:[36mallure_step_log[0m:[36m20[0m - [1m正在获取文本: 待办事项[0m
+[32m2026-03-31 14:39:05.952[0m | [1mINFO    [0m | [36mcase_keys.allure_key[0m:[36mallure_step_log[0m:[36m20[0m - [1m断言: 待办事项 == 待办事项[0m
+[32m2026-03-31 14:39:05.952[0m | [34m[1mDEBUG   [0m | [36mcase_keys.allure_key[0m:[36mallure_step_log[0m:[36m22[0m - [34m[1m断言成功[0m
+[32m2026-03-31 14:39:05.953[0m | [32m[1mSUCCESS [0m | [36mcase_keys.allure_key[0m:[36mallure_step_log[0m:[36m20[0m - [32m[1m登录成功[0m
+[32m2026-03-31 14:39:05.954[0m | [34m[1mDEBUG   [0m | [36mcase_keys.allure_key[0m:[36mallure_step_log[0m:[36m22[0m - [34m[1m正在使用 xpath 方法定位 //*[@id="app"]/div[1]/div/div[1]/div[1]/div[1]/div/div[4]/div[1] 元素[0m
+[32m2026-03-31 14:39:06.041[0m | [34m[1mDEBUG   [0m | [36mcase_keys.allure_key[0m:[36mallure_step_log[0m:[36m22[0m - [34m[1m正在使用 xpath 方法定位 //*[@id="app"]/div[1]/div/div[2]/div/div/div/div/div[1]/div[1]/div[3]/div/div[1]/button/span 元素[0m
+[32m2026-03-31 14:39:06.596[0m | [1mINFO    [0m | [36mcase_keys.allure_key[0m:[36mallure_step_log[0m:[36m20[0m - [1m强制点击元素 ['xpath', '//*[@id="app"]/div[1]/div/div[2]/div/div/div/div/div[1]/div[1]/div[3]/div/div[1]/button/span'][0m
+[32m2026-03-31 14:39:11.863[0m | [34m[1mDEBUG   [0m | [36mconftest[0m:[36minit_drivers[0m:[36m38[0m - [34m[1m关闭<selenium.webdriver.chrome.webdriver.WebDriver (session="ff732870763ef28e8ab76be880ec5d3a")>浏览器[0m

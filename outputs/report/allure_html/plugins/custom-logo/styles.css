@@ -1,0 +1,10 @@
+.side-nav__brand {
+  background: url('cskfag.jpg') no-repeat left center !important;
+  margin-left: 10px;
+  height: 60px;
+  width: 140px;
+  background-size: contain !important;
+}
+.side-nav__brand span {
+    display: none;
+}
