@@ -1,0 +1,38 @@
+[
+    {
+        "name": "report_title",
+        "values": [
+            "UIAUTO REPORT"
+        ]
+    },
+    {
+        "name": "project_name",
+        "values": [
+            "AUTOTEST"
+        ]
+    },
+    {
+        "name": "tester",
+        "values": [
+            "Azure"
+        ]
+    },
+    {
+        "name": "department",
+        "values": [
+            "AZURE"
+        ]
+    },
+    {
+        "name": "host",
+        "values": [
+            "azure2025.natapp1"
+        ]
+    },
+    {
+        "name": "run_env",
+        "values": [
+            "azure2025.natapp1"
+        ]
+    }
+]
